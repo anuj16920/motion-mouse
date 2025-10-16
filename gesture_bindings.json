@@ -1,0 +1,18 @@
+{
+    "default": {
+        "pinch": "left_click",
+        "fist": "drag",
+        "peace": "right_click",
+        "ok": "middle_click"
+    },
+    "gaming": {
+        "peace": "key_1",
+        "ok": "key_2",
+        "fist": "key_r"
+    },
+    "cad": {
+        "fist": "middle_mouse_drag",
+        "peace": "key_ctrl+z",
+        "ok": "key_ctrl+y"
+    }
+}
